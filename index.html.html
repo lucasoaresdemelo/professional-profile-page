@@ -1,0 +1,73 @@
+<!-- Documento tipo HTML em português brasileiro, com estrutura básica de uma página de perfil usando Bootstrap-->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Perfil Bootstrap</title>
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+    <!-- Define a cor de fundo da página e acrescenta uma foto -->
+    <style>
+        body { background-color: #f8f9fa; }
+        .perfil-img { width: 150px; height: 150px; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <!-- Cria uma barra de fundo preto escrito "Aula de Bootstrap" -->
+    <nav class="navbar navbar-dark bg-primary mb-5">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">Aula de Bootstrap</span>
+        </div>
+    </nav>
+    <!-- Deixa o conteúdo principal da tela centralizado -->
+    <div class="container mt-1">
+        <div class="row justify-content-center">
+            
+            <div class="col-md-4 text-center">
+                
+                <div class="card shadow-sm p-4">
+                    <div class="card-body">
+                        <img src="amy&brit.jpg" class="rounded-3 perfil-img mb-3 border" alt="Foto de Perfil">
+                        <!-- Escreve "Seu Nome Aqui" em negrito e "Estudante de Desenvolvimento Web" em cinza abaixo -->
+                        <div class="alert alert-success" role="alert">
+                            Disponível para novos projetos!
+                        </div>
+                        <h2 class="card-title">Lucas Soares de Melo
+                        <span class="badge bg-secondary">Iniciante</span>
+                        </h2>
+                        <p class="card-text text-muted">Estudante de Desenvolvimento Web</p>
+                        <hr>
+                        <!-- Cria três botões grandes, um azul para o GitHub, um verde para o WhatsApp e um preto para o currículo em PDF -->
+                        <div class="d-grid gap-2">
+                            <a href="#" class="btn btn-dark btn-lg">Ver Meu GitHub</a>
+                            <a href="#" class="btn btn-success btn-lg">Chamar no WhatsApp</a>
+                            <a href="#" class="btn btn-dark btn-lg">Ver Currículo PDF</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="row mt-3">
+                    <div class="col-6">
+                        <div class="card p-2 text-center">
+                            Idade: 28 anos
+                        </div>
+                </div>
+                    <div class="col-6">
+                        <div class="card p-2 text-center">
+                            Cidade: Assis-SP
+                        </div>
+                    </div>
+                </div>
+            </div>
+                <!-- Escreve "© 2024 - Desenvolvido com Bootstrap" em cinza claro abaixo dos botões -->
+                <p class="mt-4 text-secondary small">© 2024 - Desenvolvido com Bootstrap</p>
+            </div>
+
+        </div>
+    </div>
+    <!-- Inclui o JavaScript do Bootstrap para funcionalidades interativas, como os botões -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
